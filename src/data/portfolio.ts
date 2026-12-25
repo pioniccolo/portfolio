@@ -82,6 +82,7 @@ export const projects: Project[] = [
     highlights: [
       '3 of 8 planned duels playable, each featuring unique boss gimmicks with shops in between',
       '8 skill cards available to use and unlock across duels',
+      'NOTE: AI-generated assets are placeholders, not final assets, and may change throughout development.',
     ],
     tags: ['Godot', 'WebAssembly', 'HTML5', 'GDScript', 'Game Design'],
     demoUrl: 'projects/RPS-RPG/RPS-RPG.html',
